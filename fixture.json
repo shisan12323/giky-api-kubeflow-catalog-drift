@@ -1,0 +1,128 @@
+{
+  "before": {
+    "currency": "USD",
+    "models": [
+      {
+        "slug": "fixture-motion",
+        "prices": [
+          {
+            "amount": "0.010000",
+            "unit": "second",
+            "revision": 1,
+            "resolution": "720p",
+            "operation": "image-to-video",
+            "duration": 5,
+            "when": {
+              "generate_audio": false
+            }
+          },
+          {
+            "amount": "0.0200",
+            "unit": "second",
+            "revision": 1,
+            "resolution": "720p",
+            "operation": "image-to-video",
+            "duration": 5,
+            "when": {
+              "generate_audio": true
+            }
+          },
+          {
+            "amount": "0.009000",
+            "unit": "second",
+            "revision": 1,
+            "resolution": "480p",
+            "operation": "image-to-video",
+            "duration": 5,
+            "when": {
+              "generate_audio": false
+            }
+          }
+        ]
+      },
+      {
+        "slug": "fixture-still",
+        "prices": [
+          {
+            "amount": "0.018000",
+            "unit": "image",
+            "revision": 1,
+            "resolution": "1K",
+            "operation": "image-to-image",
+            "duration": 0,
+            "when": {
+              "quality": "draft"
+            },
+            "inputImageFee": {
+              "amount": "0.003000",
+              "free": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "after": {
+    "currency": "USD",
+    "models": [
+      {
+        "slug": "fixture-motion",
+        "prices": [
+          {
+            "amount": "0.012000",
+            "unit": "second",
+            "revision": 1,
+            "resolution": "720p",
+            "operation": "image-to-video",
+            "duration": 5,
+            "when": {
+              "generate_audio": false
+            }
+          },
+          {
+            "amount": "0.020000",
+            "unit": "second",
+            "revision": 1,
+            "resolution": "720p",
+            "operation": "image-to-video",
+            "duration": 5,
+            "when": {
+              "generate_audio": true
+            }
+          },
+          {
+            "amount": "0.025000",
+            "unit": "second",
+            "revision": 1,
+            "resolution": "1080p",
+            "operation": "image-to-video",
+            "duration": 5,
+            "when": {
+              "generate_audio": false
+            }
+          }
+        ]
+      },
+      {
+        "slug": "fixture-still",
+        "prices": [
+          {
+            "amount": "0.018000",
+            "unit": "image",
+            "revision": 1,
+            "resolution": "1K",
+            "operation": "image-to-image",
+            "duration": 0,
+            "when": {
+              "quality": "draft"
+            },
+            "inputImageFee": {
+              "amount": "0.004000",
+              "free": 1
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
